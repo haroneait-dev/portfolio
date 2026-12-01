@@ -24,7 +24,7 @@ export const socials = {
   email: `mailto:${profile.email}`,
   phone: `tel:${profile.phoneHref}`,
   linkedin: "https://www.linkedin.com/in/harone-ait-ouakli-3478a83a1",
-  bibliIa: "https://claude-mastery-saas.vercel.app",
+  bibliIa: "https://bibli-ia.com",
   company: "https://samnetworksolutions.fr",
 };
 
@@ -185,16 +185,16 @@ export const projects: Project[] = [
     context: "Projet personnel",
     period: "2026",
     summary:
-      "Application SaaS qui aide à se faire comprendre par Claude ou ChatGPT : fiches pratiques, exemples vérifiables et packs de contexte prêts à adapter. Pas encore lancée publiquement.",
+      "Application SaaS qui aide à se faire comprendre par Claude ou ChatGPT : fiches pratiques, exemples vérifiables et packs de contexte prêts à adapter. En ligne sur bibli-ia.com.",
     highlights: [
       "Application Next.js avec comptes utilisateurs (Supabase)",
       "Trois niveaux d'offre (Découverte, Plus, Pro) avec droits vérifiés côté serveur",
       "Serveur MCP réservé aux abonnés Pro, sécurisé par OAuth 2.1",
-      "Paiement Stripe préparé, activé seulement après les tests",
+      "Paiement par abonnement Stripe",
     ],
     tags: ["Next.js", "Supabase", "Stripe", "MCP", "Vercel", "IA"],
     category: "Web",
-    link: { href: "https://claude-mastery-saas.vercel.app", label: "Voir l'aperçu" },
+    link: { href: "https://bibli-ia.com", label: "Voir le site" },
     featured: true,
   },
 ];
